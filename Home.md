@@ -99,8 +99,8 @@
 
 <p> 7. Langkah terakhir, masukkan alamat 'localhost' di peramban favorit anda. Jika muncul 'Welcome to CodeIgniter!' berarti anda sudah berhasil men-deploy CI menggunakan nginx.
 
-## Akhir Kata
-<p> Terima Kasih telah membaca tutorial instalasi saya. Jika ada kesalahan mohon maaf. Sekian.
+## Kesimpulan
+<p> Men-deploy CI menggunakan nginx bukanlah hal yang mudah (dibandingkan dengan menggunakan XAMPP atau LAMPP) (menurut pengalaman saya). Namun ini adalah kemampuan yang harus anda kuasai jika anda ingin menjadi ahli infrastruktur dan arsitektur jaringan. Terima Kasih telah membaca tutorial instalasi saya. Jika ada kesalahan mohon maaf. Sekian.
 
 Referensi:
 - https://github.com/hipzi/LEMP
